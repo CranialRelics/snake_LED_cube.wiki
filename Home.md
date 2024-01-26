@@ -19,7 +19,7 @@ One day I saw this [https://twitter.com/zzaurak/status/949810395623186432](http
 What next? I decided I needed the hardware that was described on AHappyTeddy's Github.
 
 [[/images/IMG_20191120_220735.jpg]]
-
+&nbsp;
 Initial test of the panels
 
 I looked into CNC'ing some of the parts but between the really expensive quotes and the fact that I was getting nowhere fast, I decided to 3D print everything. I could always upgrade things earlier. One resource I used was the local library. They have a few 3D printers and were plenty happy to print stuff for me as a paying customer. The prices weren't too bad but I had trouble with how well the library staff could use the slicer. They were printing rafts that were likely approaching 1/3 the weight of the whole part. Not only that, but the raft was extremely difficult to detach, even with metal and plastic spatulas and putty knifes to pull things apart. I eventually got the faces apart and it looked like this.

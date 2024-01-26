@@ -19,28 +19,28 @@ One day I saw this [https://twitter.com/zzaurak/status/949810395623186432](http
 What next? I decided I needed the hardware that was described on AHappyTeddy's Github.
 
 [[/images/IMG_20191120_220735.jpg]]
-&nbsp;
-Initial test of the panels
+
+**Initial test of the panels**
 
 I looked into CNC'ing some of the parts but between the really expensive quotes and the fact that I was getting nowhere fast, I decided to 3D print everything. I could always upgrade things earlier. One resource I used was the local library. They have a few 3D printers and were plenty happy to print stuff for me as a paying customer. The prices weren't too bad but I had trouble with how well the library staff could use the slicer. They were printing rafts that were likely approaching 1/3 the weight of the whole part. Not only that, but the raft was extremely difficult to detach, even with metal and plastic spatulas and putty knifes to pull things apart. I eventually got the faces apart and it looked like this.
 
 [[/images/IMG_20191120_220729.jpg]]
-&nbsp;
-First test of the 3D printed parts
+
+**First test of the 3D printed parts**
 
 [[/images/IMG_20191120_220754-2.jpg]]
-&nbsp;
-Working through all the panels
+
+**Working through all the panels**
 
  The 3D printed frame looked pretty good so onto more assembly. Next I looked at wiring up and testing the power system. I used buck converts based on LM2596. I also used a PDB XT60 Matek Power Distribution Board to interface the LiPo to the rest of the cube. LiPo is probably not the best choice here, and the original design had a 3D printed case for 61850 cells. I decided LiPo's because it was easier to get the energy density up. In hindsight this was not the best move since the geometry of the LiPo meant that I wasted space in the cube.
 
 [[/images/IMG_20191108_213417.jpg]]
-&nbsp;
-Testing the PSs
+
+**Testing the PSs**
 
 [[/images/IMG_20191109_145149.jpg]]
-&nbsp;
-Drone LiPo distribution board testing
+
+**Drone LiPo distribution board testing**
 
 Here I'm testing powering the panels from the newly soldered power system.
 
@@ -49,51 +49,51 @@ Here I'm testing powering the panels from the newly soldered power system.
 Around this time, I noticed that there was some irregularity with the 3D printed panel frames. I believe when I was removing the rafts on the print I took off too many layers and some of the frames were physically thinner. This was all I needed to get my own 3D printer and have fun printing stuff myself.
 
 [[/images/IMG_20191202_212038.jpg]]
-&nbsp;
-First print off personal 3D printer, Black Frame
+
+**First print off personal 3D printer, Black Frame**
 
 [[/images/IMG_20191202_212027.jpg]]
-&nbsp;
-Mixture of library and my parts
+
+**Mixture of library and my parts**
 
 [[/images/IMG_20191202_224016.jpg]]
 
 [[/images/IMG_20191203_202124.jpg]]
-&nbsp;
-Working through soldering up the PSs
+
+**Working through soldering up the PSs**
 
 Here I'm doing a fit check on the mounting of everything. The electrolytic capacitors I got were physically too big. I ended up dremeling some material out and rotating it 90 degrees to get things to fit nicely.
 
 [[/images/IMG_20191203_203436.jpg]]
-&nbsp;
-Fit Check
+
+**Fit Check**
 
 [[/images/IMG_20191203_203443.jpg]]
-&nbsp;
-Dremeled piece without parts
+
+**Dremeled piece without parts**
 
 [[/images/IMG_20191203_210637.jpg]]
-&nbsp;
-Mostly together
+
+**Mostly together**
 
 [[/images/IMG_20191203_211022.jpg]]
 
 [[/images/IMG_20191203_211418.jpg]]
 
 [[/images/IMG_20191204_210439.jpg]]
-&nbsp;
-Fit check with new frame and everything together
+
+**Fit check with new frame and everything together**
 
 [[/images/IMG_20191204_211421.jpg]]
-&nbsp;
-Assembly!
+
+**Assembly!**
 
 [[/images/IMG_20191204_213522.jpg]]
-&nbsp;
-Picture of me tuning regulators
+
+**Picture of me tuning regulators**
 
 [[/images/IMG_20191204_213713.jpg]]
-&nbsp;
+
 Prepping RGB Matrix Driver for Pi
 
 [[/images/IMG_20191204_213914.jpg]]
@@ -107,12 +107,12 @@ At this point the Raspberry Pi is inside. I got excited here because you could r
 [[/images/IMG_20191204_224225.jpg]]
 
 [[/images/IMG_20191204_224254.jpg]]
-&nbsp;
+
 First test with self-sufficient cube
 
 [[/images/IMG_20191205_091509.jpg]]
-&nbsp;
-Assembling the lid hinge
+
+**Assembling the lid hinge**
 
 It's kind of a spaghetti mess in here at this point, but this allows me to take everything apart and remain connected. Each panel has at least 7-8 inches of power line to wrap up in there. There's also not a lot of room for my hands to work inside the cube while it's mostly assembled so I found myself reassembling the cube a few times as things came together.
 
@@ -122,7 +122,8 @@ I was essentially done assembling the cube when I noticed one of the panels malf
 
 [[/images/IMG_20191208_121750.jpg]]
 [[/images/IMG_20191208_121753.jpg]]
-Malfunctioning Panel
+
+**Malfunctioning Panel**
 
 After taking off the frame to try different orientations, I noticed an issue. I had screwed one of the screws too tight and had broken through the solder mask. I tried a few things to fix this, but this was mostly broken, so I ordered a new panel.
 
